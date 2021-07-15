@@ -48,8 +48,8 @@ public OnLogin(player_id, const arguments[]) {
     // send a response status to the player
     // CEFINT(value) for integers
     // CEFFLOAT(value) for floats
-    // CEFSTRING(value) for string ...
-    // cef_emit_event(player_id, "someevent", CEFINT(0), CEFFLOAT(25.51), CEFSTRING("hellow!"));
+    // CEFSTR(value) for string ...
+    // cef_emit_event(player_id, "someevent", CEFINT(0), CEFFLOAT(25.51), CEFSTR("hellow!"));
     cef_emit_event(player_id, "loginpage:response", CEFINT(success));
 
     if (success) {
