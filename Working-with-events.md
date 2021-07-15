@@ -46,7 +46,7 @@ public OnLogin(player_id, const arguments[]) {
     new success = compare_player_password(player_id, arguments);
 
     // send a response status to the player
-    cef_emit_event(player_id, "loginpage:response", success);
+    cef_emit_event(player_id, "loginpage:response", CEFINT(success));
 
     if (success) {
         // your code when user is logged in
